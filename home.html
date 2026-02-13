@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTÜ | Telefon Rehberi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+        integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-content">
+            <a href="tel:04228461265" class="header-link">
+                <i class="fas fa-phone"></i> 0(422)8461265
+            </a>
+            <a href="mailto:basinyayin@erciyes.edu.tr" class="header-link">
+                <i class="fas fa-envelope"></i> oidb@ozal.edu.tr
+            </a>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/malatyaturgutozaledu/?locale=tr_TR" target="_blank"><i
+                        class="fab fa-facebook"></i></a>
+                <a href="https://x.com/MTU_ozaledu?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"
+                    target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.instagram.com/malatyaturgutozaledu/" target="_blank"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="https://tr.linkedin.com/school/malatya-turgut-ozal-universitesi/" target="_blank"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="https://www.youtube.com/channel/UC1vdFuS3OMIn5jwOIUyAdKQ" target="_blank"><i
+                        class="fab fa-youtube"></i></a>
+
+            </div>
+            <div id="adsoyadarama" class="tab-content">
+                <form method="GET" action="adsoyad.php">
+                    <label for="adsoyad"></label>
+                    <input type="text" id="adsoyad" name="adsoyad" placeholder="Ad Soyad Giriniz" value="">
+                    <button type="submit">ARAMA</button>
+            </div>
+        </div>
+    </header>
+    <header>
+        <nav>
+            <ul class="nav-bar">
+                <li class="logo"><a href="home.html"> <img src="images/logo.png" alt=""></a></li>
+                <input type="checkbox" id="check">
+                <span class="menu">
+                    <li><a href="home.html">ANA SAYFA</a></li>
+                    <li><a href="santral.html">SANTRAL</a></li>
+                    <li><a href="epostafax.html">E-POSTA FAX </a></li>
+                    <li><a href="kampustelefon.html">KAMPÜS TELEFON</a></li>
+                    <li><a href="malatyatelefon.html">MALATYA TELEFON</a></li>
+                    <li class="menu-search-bar">
+                        <input type="text" placeholder="   Akademik-İdari Personel, Birim Adı?">
+                        <button>Arama</button>
+                    </li>
+                    <label for="check" class="close-menu"><i class="fas fa-times"></i></label>
+                </span>
+                <label for="check" class="open-menu"><i class="fas fa-bars"></i></label>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="slider">
+        <img class="mySlides" src="images/1.png">
+        <img class="mySlides" src="images/2.png">
+    </div>
+    <div class="container">
+
+        <div class="box"><i class="fa-solid fa-user-tie fa-2xl"></i>
+            <div class="card" onclick="redirectTo(
+                'akademik.html')">
+                <h2>Akademik<br> Personel Arama</h2>
+                <p>Akademik Personel;Ad Soyad,Ünvan ve Bölümlere Göre Arama</p>
+            </div>
+        </div>
+        <div class="box"><i class="fa-solid fa-user-tie fa-2xl"></i>
+            <div class="card" onclick="redirectTo('idari.html')">
+                <h2>İdari<br> Personel Arama</h2>
+                <p>İdari Personel;Ad Soyad,Ünvan ve Bölümlere Göre Arama</p>
+            </div>
+        </div>
+        <div class="box"><i class="fa-solid fa-user-tie fa-2xl"></i>
+            <div class="card" onclick="redirectTo('birim.html')">
+                <h2>Birim<br>Arama</h2>
+                <p>Birimler,Alt Birimler,Büro ve Diğer Alanlarda Arama</p>
+            </div>
+        </div>
+
+
+    </div>
+
+    <div class="custom-cards">
+        <div class="custom-card custom-purple">
+            <h3>MTÜ SANTRAL</h3>
+            <p>(0422)8461255 </p>
+        </div>
+        <div class="custom-card custom-green">
+            <h3>MALATYA EĞİTİM ARAŞTIRMA HASTANESİ </h1>
+                <p>4445634 </p>
+        </div>
+        <div class="custom-card custom-blue">
+            <h3>MALATYA DİŞ HASTANESİ </h3>
+            <p>+90 352 444 71 38</p>
+        </div>
+        <div class="custom-card custom-orange">
+            <h3>MTÜ WHATSAPP </h3>
+            <p>(0534) 772 17 01</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <p>2018 - 2024 © Malatya Turgut Özal Üniversitesi Bilgi İşlem Daire Başkanlığı</p>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/malatyaturgutozaledu/?locale=tr_TR" target="_blank"><i
+                        class="fab fa-facebook"></i></a>
+                <a href="https://x.com/MTU_ozaledu?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"
+                    target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.youtube.com/channel/UC1vdFuS3OMIn5jwOIUyAdKQ" target="_blank"><i
+                        class="fab fa-youtube"></i></a>
+                <a href="https://www.instagram.com/malatyaturgutozaledu/" target="_blank"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="https://tr.linkedin.com/school/malatya-turgut-ozal-universitesi/" target="_blank"><i
+                        class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // carousel
+
+        var myIndex = 0;
+        carousel();
+
+        function carousel() {
+            var i;
+            var x = document.getElementsByClassName("mySlides");
+            for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";
+            }
+            myIndex++;
+            if (myIndex > x.length) { myIndex = 1 }
+            x[myIndex - 1].style.display = "block";
+            setTimeout(carousel, 2000); // Change image every 2 seconds
+        }
+        function redirectTo(url) {
+            window.location.href = url;
+        }
+
+
+    </script>
+</body>
+
+</html>

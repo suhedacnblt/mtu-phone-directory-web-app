@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTÜ | Telefon Rehberi</title>
+    <link rel="stylesheet" href="malatyatelefon.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+        integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-content">
+            <a href="tel:04228461265" class="header-link">
+                <i class="fas fa-phone"></i> 0(422)8461265
+            </a>
+            <a href="mailto:basinyayin@erciyes.edu.tr" class="header-link">
+                <i class="fas fa-envelope"></i> oidb@ozal.edu.tr
+            </a>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/malatyaturgutozaledu/?locale=tr_TR" target="_blank"><i
+                        class="fab fa-facebook"></i></a>
+                <a href="https://x.com/MTU_ozaledu?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"
+                    target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.instagram.com/malatyaturgutozaledu/" target="_blank"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="https://tr.linkedin.com/school/malatya-turgut-ozal-universitesi/" target="_blank"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="https://www.youtube.com/channel/UC1vdFuS3OMIn5jwOIUyAdKQ" target="_blank"><i
+                        class="fab fa-youtube"></i></a>
+
+            </div>
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="   Akademik-İdari Personel, Birim Adı?">
+                <button id="search-button">Arama Yap</button>
+            </div>
+
+        </div>
+    </header>
+    <header>
+        <nav>
+            <ul class="nav-bar">
+                <li class="logo"><a href="home.html"> <img src="images/logo.png" alt=""></a></li>
+                <input type="checkbox" id="check">
+                <span class="menu">
+                    <li><a href="home.html">ANA SAYFA</a></li>
+                    <li><a href="santral.html">SANTRAL</a></li>
+                    <li><a href="epostafax.html">E-POSTA FAX </a></li>
+                    <li><a href="kampustelefon.html">KAMPÜS TELEFON</a></li>
+                    <li><a href="malatyatelefon.html">MALATYA TELEFON</a></li>
+                    <li class="menu-search-bar">
+                        <input type="text" placeholder="   Akademik-İdari Personel, Birim Adı?">
+                        <button>Arama</button>
+                    </li>
+                    <label for="check" class="close-menu"><i class="fas fa-times"></i></label>
+                </span>
+                <label for="check" class="open-menu"><i class="fas fa-bars"></i></label>
+            </ul>
+        </nav>
+    </header>
+    <div class="image-container">
+        <img src="images/deneme1.png" alt="Fotoğraf">
+        <div class="text-overlay">
+            Malatya Kurum Telefonları </div>
+    </div>
+    <div class="tab-container">
+        <!-- Sekme düğmeleri -->
+        <div class="tab-buttons">
+            <button class="tab-button active" onclick="openTab(event, 'hastaneler')">HASTANELER</button>
+            <button class="tab-button" onclick="openTab(event, 'kamukurumu')">KAMU KURUMLARI</button>
+            <button class="tab-button" onclick="openTab(event, 'emniyetmuduru')">EMNİYET MÜDÜRLÜĞÜ</button>
+            <button class="tab-button" onclick="openTab(event, 'kargo')">KARGO</button>
+            <button class="tab-button" onclick="openTab(event, 'otobusfirma')">OTOBÜS FİRMALARI</button>
+            <button class="tab-button" onclick="openTab(event, 'thyddy')">THY-DDY</button>
+        </div>
+
+        <!-- Sekme içerikleri -->
+        <div id="hastaneler" class="tab-content">
+            <table>
+                <tr>
+                    <th class="s_title">Kurum Adı</th>
+                    <th class="s_title">Telefonu</th>
+
+                </tr>
+                <tr>
+                    <td>Akçadağ Şehit Gökhan Aslan Devlet Hastanesi</td>
+                    <td>(0422) 417 28 88<br>(0422) 417 29 99</td>
+                </tr>
+                <tr>
+                    <td>Arapgir Ali Özge Devlet Hastanesi</td>
+                    <td>(0422) 811 41 00<br>(0422) 811 30 05</td>
+                </tr>
+                <tr>
+                    <td>Darende Hulusi Efendi Devlet Hastanesi</td>
+                    <td>(0422) 615 10 11</td>
+                </tr>
+                <tr>
+                    <td>Doğansehir Şehit Esra Köse Başaran Devlet Hastanesi</td>
+                    <td>(0422) 517 22 88</td>
+                </tr>
+                <tr>
+                    <td>Hekimhan Devlet Hastanesi</td>
+                    <td>(0422) 713 28 99</td>
+                </tr>
+                <tr>
+                    <td>Kale İlçe Entegre Hastanesi</td>
+                    <td>(0422) 861 62 41</td>
+                </tr>
+                <tr>
+                    <td>Kuluncak Şehit Mehmet Ali Şekerci İlçe Devlet Hastanesi</td>
+                    <td>(0422) 681 20 10</td>
+                </tr>
+                <tr>
+                    <td>Malatya Eğitim ve Araştırma Hastanesi</td>
+                    <td>(0444) 56 34<br>(0422) 504 88 10<br>(0422) 504 88 25</td>
+                </tr>
+                <tr>
+                    <td>Malatya Eğitim ve Araştırma Hastanesi Kadın Doğum ve Çocuk Hastanesi</td>
+                    <td>(0422) 212 10 10</td>
+                </tr>
+                <tr>
+                    <td>Malatya Şehit Mehmet Kılıç Ağız ve Diş Sağlığı Hastanesi</td>
+                    <td>(0422) 221 01 34<br>(0422) 221 01 35<br>(0422) 221 01 78</td>
+                </tr>
+                <tr>
+                    <td>Malatya Battalgazi Devlet Hastanesi</td>
+                    <td>(0422) 504 88 10<br>(0422) 504 88 25</td>
+                </tr>
+                <tr>
+                    <td>Malatya Şehit Esra Köse Başaran Devlet Hastanesi</td>
+                    <td>(0422) 561 24 25</td>
+                </tr>
+                <tr>
+                    <td>Puturge Devlet Hastanesi</td>
+                    <td>(0422) 561 21 56</td>
+                </tr>
+                <tr>
+                    <td>Yeşilyurt Hasan Çalık Devlet Hastanesi</td>
+                    <td>(0422) 481 22 00<br>(0422) 481 22 01<br>(0422) 481 22 02</td>
+                </tr>
+                <tr>
+                    <td>Yazıhan Şehit Eyüp Hacıoğlu İlçe Entegre Hastanesi</td>
+                    <td>(0422) 751 41 05</td>
+                </tr>
+                </tr>
+            </table>
+        </div>
+        <div id="kamukurumu" class="tab-content">
+            <table>
+                <tr>
+                    <th class="s_title">Kurum Adı</th>
+                    <th class="s_title">Telefon Numarası</th>
+                </tr>
+                <tr>
+                <tr>
+                    <td>Akçadağ Belediyesi</td>
+                    <td>(0422) 417 10 36 / (0422) 417 12 05</td>
+                </tr>
+                <tr>
+                    <td>Aile ve Sosyal Hizmetler İl Müdürlüğü</td>
+                    <td>(0422) 321 12 93<br>(0422) 321 12 98<br>(0422) 325 99 22<br>(0422) 325 99 25</td>
+                </tr>
+                <tr>
+                    <td>Gençlik ve Spor İl Müdürlüğü</td>
+                    <td>(0422) 323 79 61<br>(0422) 323 79 62<br>(0422) 323 79 63<br>(0422) 326 48 90<br>(0422) 324 52 60
+                    </td>
+                </tr>
+                <tr>
+                    <td>İl Afet ve Acil Durum Müdürlüğü</td>
+                    <td>(0422) 324 28 98<br>(0422) 324 28 99</td>
+                </tr>
+                <tr>
+                    <td>İl Emniyet Müdürlüğü</td>
+                    <td>(0422) 212 55 00</td>
+                </tr>
+                <tr>
+                    <td>İl Jandarma Komutanlığı</td>
+                    <td>(0422) 341 03 10</td>
+                </tr>
+                <tr>
+                    <td>İl Milli Eğitim Müdürlüğü</td>
+                    <td>(0422) 280 44 00<br>(0422) 280 45 48</td>
+                </tr>
+                <tr>
+                    <td>İl Müftülüğü</td>
+                    <td>(0422) 371 11 95 / 97 / 99</td>
+                </tr>
+                <tr>
+                    <td>İl Nüfus ve Vatandaşlık Müdürlüğü</td>
+                    <td>(0422) 326 46 65</td>
+                </tr>
+                <tr>
+                    <td>İl Sağlık Müdürlüğü</td>
+                    <td>(0422) 326 22 66</td>
+                </tr>
+                <tr>
+                    <td>Kültür ve Turizm Müdürlüğü</td>
+                    <td>(0422) 280 17 00</td>
+                </tr>
+                <tr>
+                    <td>Kadastro Müdürlüğü</td>
+                    <td>(0422) 280 11 36</td>
+                </tr>
+                <tr>
+                    <td>PTT Başmüdürlüğü</td>
+                    <td>(0422) 324 34 35</td>
+                </tr>
+                <tr>
+                    <td>Telekom İl Müdürlüğü</td>
+                    <td>(0422) 555 10 10</td>
+                </tr>
+                <tr>
+                    <td> İl Valiliği</td>
+                    <td>(0422) 324 22 66<br>(0422) 323 02 43</td>
+                </tr>
+            </table>
+        </div>
+        <div id="emniyetmuduru" class="tab-content">
+            <table>
+                <tr>
+                    <th class="s_title">Kurum Adı</th>
+                    <th class="s_title">Telefon Numarası</th>
+                </tr>
+                <tr>
+                    <td>Akçadağ İlçe Emniyet Müdürlüğü</td>
+                    <td>+90 422 417 11 28</td>
+                </tr>
+                <tr>
+                    <td>Arapgir İlçe Emniyet Amirliği</td>
+                    <td>+90 422 811 41 11</td>
+                </tr>
+                <tr>
+                    <td>Arguvan İlçe Emniyet Amirliği</td>
+                    <td>+90 422 771 21 35</td>
+                </tr>
+                <tr>
+                    <td>Battalgazi İlçe Emniyet Müdürlüğü</td>
+                    <td>+90 422 323 60 60</td>
+                </tr>
+                <tr>
+                    <td>Darende İlçe Emniyet Müdürlüğü</td>
+                    <td>+90 422 615 11 23</td>
+                </tr>
+                <tr>
+                    <td>Doğanşehir İlçe Emniyet Müdürlüğü</td>
+                    <td>+90 422 517 10 50</td>
+                </tr>
+                <tr>
+                    <td>Doğanyol İlçe Emniyet Amirliği</td>
+                    <td>+90 422 881 61 61</td>
+                </tr>
+                <tr>
+                    <td>Erhaç Havalimanı Koruma Şube Müdürlüğü</td>
+                    <td>+90 422 266 03 90</td>
+                </tr>
+                <tr>
+                    <td>Hekimhan İlçe Emniyet Müdürlüğü</td>
+                    <td>+90 422 713 11 46</td>
+                </tr>
+                <tr>
+                    <td>Kale İlçe Emniyet Amirliği</td>
+                    <td>+90 422 861 69 27</td>
+                </tr>
+                <tr>
+                    <td>Kuluncak İlçe Emniyet Müdürlüğü</td>
+                    <td>+90 422 681 20 71</td>
+                </tr>
+                <tr>
+                    <td>Malatya İl Emniyet Müdürlüğü</td>
+                    <td>+90 422 212 16 64</td>
+                </tr>
+                <tr>
+                    <td>Pütürge İlçe Emniyet Amirliği</td>
+                    <td>+90 422 561 21 70</td>
+                </tr>
+                <tr>
+                    <td>Trafik Tescil ve Denetleme Şube Müdürlüğü</td>
+                    <td>+90 422 212 55 00</td>
+                </tr>
+                <tr>
+                    <td>Yazıhan İlçe Emniyet Müdürlüğü</td>
+                    <td>+90 422 751 42 44</td>
+                </tr>
+                <tr>
+                    <td>Yeşilyurt İlçe Emniyet Müdürlüğü</td>
+                    <td>+90 422 326 02 83</td>
+                </tr>
+            </table>
+        </div>
+        <div id="kargo" class="tab-content">
+            <table>
+                <tr>
+                    <th class="s_title">Kurum Adı</th>
+                    <th class="s_title">Telefon Numarası</th>
+                </tr>
+                <tr>
+                    <td>Malatya PTT Posta İşleme ve Dağıtım Merkezi</td>
+                    <td>(0422) 324 07 39</td>
+                </tr>
+                <tr>
+                    <td>PTT Malatya Posta İşleme ve Dağıtım Merkez Müdürlüğü (PİDM)</td>
+                    <td>(444)1 788</td>
+                </tr>
+
+                <tr>
+                    <td>PTT</td>
+                    <td>(0422) 336 07 34</td>
+                </tr>
+                <tr>
+                    <td>Yurtiçi Kargo Bezirgan</td>
+                    <td>(0422) 238 07 56</td>
+                </tr>
+                <tr>
+                    <td>Yurtiçi Kargo Kayısı Kent</td>
+                    <td>(0422) 280 32 83</td>
+                </tr>
+                <tr>
+                    <td>Yurtiçi Kargo Beydağı</td>
+                    <td>(0422) 336 05 81</td>
+                </tr>
+                <tr>
+                    <td>Yurtiçi Kargo Arslantepe</td>
+                    <td>(0422) 280 33 04</td>
+                </tr>
+                <tr>
+                    <td>Malatya Kargo Merkezi</td>
+                    <td>(0422) 212 82 65</td>
+                </tr>
+                <tr>
+                    <td>Yurtiçi Kargo Özsan</td>
+                    <td>(0422) 238 27 56</td>
+                </tr>
+                <tr>
+                    <td>Yurtiçi Kargo Melita</td>
+                    <td>(0422) 280 33 00</td>
+                </tr>
+            </table>
+        </div>
+        <div id="otobusfirma" class="tab-content">
+            <table>
+                <tr>
+                    <th class="s_title">Kurum Adı</th>
+                    <th class="s_title">Telefonu</th>
+                </tr>
+                <tr>
+                    <td>Adıyaman Gülaras Turizm</td>
+                    <td>+90 541 853 02 46</td>
+                </tr>
+                <tr>
+                    <td>Adıyaman Ünal Turizm</td>
+                    <td>+90 422 238 30 88</td>
+                </tr>
+                <tr>
+                    <td>Best Van Turizm</td>
+                    <td>+90 422 238 34 44</td>
+                </tr>
+                <tr>
+                    <td>Bingöl Yüzenada Turizm</td>
+                    <td>+90 507 994 97 32</td>
+                </tr>
+                <tr>
+                    <td>Bitlis Taç Turizm</td>
+                    <td>+90 422 238 09 41</td>
+                </tr>
+                <tr>
+                    <td>Can Diyarbakır Turizm</td>
+                    <td>+90 422 238 47 35</td>
+                </tr>
+                <tr>
+                    <td>Can Dersim Tuncelililer</td>
+                    <td>+90 422 238 41 48</td>
+                </tr>
+                <tr>
+                    <td>Can Elbistan Turizm</td>
+                    <td>+90 422 238 47 95</td>
+                </tr>
+                <tr>
+                    <td>Cesur Bingöl Turizm</td>
+                    <td>+90 422 238 47 37</td>
+                </tr>
+                <tr>
+                    <td>Cizre İtimat</td>
+                    <td>+90 422 238 47 40</td>
+                </tr>
+                <tr>
+                    <td>Çağdaş Travel</td>
+                    <td>+90 422 238 47 40</td>
+                </tr>
+                <tr>
+                    <td>Çakıroğlu Turizm</td>
+                    <td>+90 422 238 34 44</td>
+                </tr>
+                <tr>
+                    <td>Dadaş Turizm</td>
+                    <td>+90 422 238 30 88</td>
+                </tr>
+                <tr>
+                    <td>Dilmenler Mardin Seyahat</td>
+                    <td>+90 541 809 55 92</td>
+                </tr>
+                <tr>
+                    <td>Elazığ Hazar Turizm</td>
+                    <td>+90 422 238 39 73</td>
+                </tr>
+                <tr>
+                    <td>Elazığ Murat Turizm</td>
+                    <td>+90 422 238 46 49</td>
+                </tr>
+                <tr>
+                    <td>Esadaş Turizm</td>
+                    <td>+90 422 238 17 22</td>
+                </tr>
+                <tr>
+                    <td>Fındıklı Toros Turizm</td>
+                    <td>+90 422 238 47 40</td>
+                </tr>
+                <tr>
+                    <td>Has Bingöl Turizm</td>
+                    <td>+90 533 739 20 97</td>
+                </tr>
+                <tr>
+                    <td>Has Elazığlılar Turizm</td>
+                    <td>+90 422 238 47 40</td>
+                </tr>
+                <tr>
+                    <td>Has Muş Tur</td>
+                    <td>+90 545 467 97 33</td>
+                </tr>
+                <tr>
+                    <td>Has Turizm</td>
+                    <td>+90 422 238 41 48</td>
+                </tr>
+                <tr>
+                    <td>Kahta Petrol Turizm</td>
+                    <td>+90 422 238 41 48</td>
+                </tr>
+                <tr>
+                    <td>Kamil Koç</td>
+                    <td>+90 422 238 47 85</td>
+                </tr>
+                <tr>
+                    <td>Kiğı Karakoçan Turizm</td>
+                    <td>+90 539 355 55 56</td>
+                </tr>
+                <tr>
+                    <td>Lider Elbistan Turizm</td>
+                    <td>+90 422 238 09 41</td>
+                </tr>
+                <tr>
+                    <td>Lider Muş Tur</td>
+                    <td>+90 533 935 75 19</td>
+                </tr>
+                <tr>
+                    <td>Lider Siirt Seyahat</td>
+                    <td>+90 422 238 56 44</td>
+                </tr>
+                <tr>
+                    <td>Lüks Batman Seyahat</td>
+                    <td>+90 534 572 20 34</td>
+                </tr>
+                <tr>
+                    <td>Lüks Ereğli</td>
+                    <td>+90 422 238 31 44</td>
+                </tr>
+                <tr>
+                    <td>Lüks Fırat Turizm</td>
+                    <td>+90 422 238 22 22</td>
+                </tr>
+                <tr>
+                    <td>Mis Amasya Tur</td>
+                    <td>+90 422 238 47 37</td>
+                </tr>
+                <tr>
+                    <td>Muş Yolu Turizm</td>
+                    <td>+90 552 181 49 14</td>
+                </tr>
+                <tr>
+                    <td>Öz Diyarbakır Turizm</td>
+                    <td>+90 533 694 32 44</td>
+                </tr>
+                <tr>
+                    <td>Öz Elazığlılar</td>
+                    <td>+90 533 130 14 59</td>
+                </tr>
+                <tr>
+                    <td>Öz Elbistan Seyahat</td>
+                    <td>+90 422 238 47 95</td>
+                </tr>
+                <tr>
+                    <td>Öz Erciş Seyahat</td>
+                    <td>+90 422 238 46 49</td>
+                </tr>
+                <tr>
+                    <td>Öz Has Bingöl Seyahat</td>
+                    <td>+90 422 325 26 63</td>
+                </tr>
+                <tr>
+                    <td>Özlem Batman</td>
+                    <td>+90 549 513 72 05</td>
+                </tr>
+                <tr>
+                    <td>Özlem Bingöl Seyahat</td>
+                    <td>+90 422 325 26 63</td>
+                </tr>
+                <tr>
+                    <td>Özlem Cizre Nuh</td>
+                    <td>+90 541 341 44 42</td>
+                </tr>
+                <tr>
+                    <td>Özlem Diyarbakır Seyahat</td>
+                    <td>+90 422 238 47 90</td>
+                </tr>
+                <tr>
+                    <td>Özlem Van Tur</td>
+                    <td>+90 422 238 47 40</td>
+                </tr>
+                <tr>
+                    <td>Siirt Petrol Turizm</td>
+                    <td>+90 533 920 48 18</td>
+                </tr>
+                <tr>
+                    <td>Star Batman</td>
+                    <td>+90 530 413 36 82</td>
+                </tr>
+                <tr>
+                    <td>Star Diyarbakır</td>
+                    <td>+90 422 238 08 74</td>
+                </tr>
+                <tr>
+                    <td>Tokat Seyahat</td>
+                    <td>+90 422 238 41 49</td>
+                </tr>
+                <tr>
+                    <td>Tokat Yıldızı</td>
+                    <td>+90 422 238 09 41</td>
+                </tr>
+                <tr>
+                    <td>Turay Seyahat</td>
+                    <td>+90 546 519 24 45</td>
+                </tr>
+                <tr>
+                    <td>Van Kalesi Turizm</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td>Vangölü Turizm</td>
+                    <td>+90 533 707 38 44</td>
+                </tr>
+                <tr>
+                    <td>Vanyolu Seyahat</td>
+                    <td>+90 531 595 33 57</td>
+                </tr>
+                <tr>
+                    <td>Yeni Erciş İtimat</td>
+                    <td>+90 530 918 68 86</td>
+                </tr>
+                <tr>
+                    <td>Yeni Van Seyahat</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td>Yeşil Muş Ovası</td>
+                    <td>+90 533 303 24 07</td>
+                </tr>
+
+            </table>
+        </div>
+
+        <div id="thyddy" class="tab-content">
+            <table>
+                <tr>
+                    <th class="s_title">Kurum Adı</th>
+                    <th class="s_title">Telefonu</th>
+                </tr>
+                <tr>
+                    <td>Malatya Otogarı</td>
+                    <td>(0 422) 238 00 00</td>
+                </tr>
+                <tr>
+                    <td>Türk Hava Yolları (THY)</td>
+                    <td>(0 422) 212 10 00</td>
+                </tr>
+                <tr>
+                    <td>Pegasus Havayolları</td>
+                    <td>(0 850) 250 67 77</td>
+                </tr>
+                <tr>
+                    <td>SunExpress Havayolları</td>
+                    <td>(0 422) 325 55 00</td>
+                </tr>
+                <tr>
+                    <td>Onur Air ( hizmet dışı olabilir)</td>
+                    <td>(0422) 212 12 12</td>
+                </tr>
+                <tr>
+                    <td>TCDD (Tren Garı - Malatya)</td>
+                    <td>(0 422) 212 40 40</td>
+                </tr>
+                <tr>
+                    <td>VIP Turizm</td>
+                    <td>(0 422) 238 47 85</td>
+                </tr>
+                <tr>
+                    <td>Havaş (Havalimanı Servisleri)</td>
+                    <td>(0 422) 212 75 1</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <footer>
+        <div class="footer-container">
+            <p>2003 - 2024 © Erciyes Üniversitesi Bilgi İşlem Daire Başkanlığı</p>
+            <div class="social-icons">
+                <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+    <style>
+        /* Görsellerin üstündeki yazı */
+        .image-container {
+            position: relative;
+            width: 100%;
+            height: auto;
+        }
+
+        img {
+            height: auto;
+            width: 100%;
+        }
+
+        .text-overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+            text-align: center;
+        }
+
+        /* Responsive Düzenlemeler */
+        @media (max-width: 768px) {
+
+
+            .text-overlay {
+                font-size: 30px;
+                /* Küçük ekranlar için yazı boyutunu küçült */
+            }
+        }
+
+        @media (max-width: 480px) {
+            .text-overlay {
+                font-size: 24px;
+                /* Çok küçük ekranlar için yazıyı daha da küçült */
+            }
+
+
+        }
+    </style>
+</body>
+
+</html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTÜ | Telefon Rehberi</title>
+    <link rel="stylesheet" href="akademik.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+        integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-content">
+            <a href="tel:04228461265" class="header-link">
+                <i class="fas fa-phone"></i> 0(422)8461265
+            </a>
+            <a href="mailto:basinyayin@erciyes.edu.tr" class="header-link">
+                <i class="fas fa-envelope"></i> oidb@ozal.edu.tr
+            </a>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/malatyaturgutozaledu/?locale=tr_TR" target="_blank"><i
+                        class="fab fa-facebook"></i></a>
+                <a href="https://x.com/MTU_ozaledu?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"
+                    target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.instagram.com/malatyaturgutozaledu/" target="_blank"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="https://tr.linkedin.com/school/malatya-turgut-ozal-universitesi/" target="_blank"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="https://www.youtube.com/channel/UC1vdFuS3OMIn5jwOIUyAdKQ" target="_blank"><i
+                        class="fab fa-youtube"></i></a>
+
+            </div>
+
+        </div>
+    </header>
+    <header>
+        <nav>
+            <ul class="nav-bar">
+                <li class="logo"><a href="home.html"> <img src="images/logo.png" alt=""></a></li>
+                <input type="checkbox" id="check">
+                <span class="menu">
+                    <li><a href="home.html">ANA SAYFA</a></li>
+                    <li><a href="santral.html">SANTRAL</a></li>
+                    <li><a href="epostafax.html">E-POSTA FAX </a></li>
+                    <li><a href="kampustelefon.html">KAMPÜS TELEFON</a></li>
+                    <li><a href="malatyatelefon.html">MALATYA TELEFON</a></li>
+                    <li class="menu-search-bar">
+                        <input type="text" placeholder="   Akademik-İdari Personel, Birim Adı?">
+                        <button>Arama</button>
+                    </li>
+                    <label for="check" class="close-menu"><i class="fas fa-times"></i></label>
+                </span>
+                <label for="check" class="open-menu"><i class="fas fa-bars"></i></label>
+            </ul>
+        </nav>
+    </header>
+    <div class="image-container">
+        <img src="images/alfabetikarama.png" alt="Fotoğraf">
+        <div class="text-overlay">İdari Personel Arama </div>
+    </div>
+
+    <div class="tab-container">
+        <!-- Sekme düğmeleri -->
+        <div class="tab-buttons">
+            <button class="tab-button active" onclick="openTab(event, 'alfabetik')">ALFABETİK ARAMA</button>
+            <button class="tab-button" onclick="openTab(event, 'birimarama')">BİRİM ARAMA</button>
+            <button class="tab-button" onclick="openTab(event, 'adsoyadarama')">AD SOYAD ARAMA</button>
+            <button class="tab-button" onclick="openTab(event, 'altbirimarama')">ALT BİRİM ARAMA</button>
+        </div>
+
+        <!-- Sekme içerikleri -->
+        <div id="alfabetik" class="tab-content">
+            <form name="form1" id="form1" action="idari.php" method="GET">
+                <select name="harf" id="harf">
+                    <option value="">Harf seçiniz</option>
+                    <option value="A">A</option>
+                    <option value="B">B</option>
+                    <option value="C">C</option>
+                    <option value="Ç">Ç</option>
+                    <option value="D">D</option>
+                    <option value="E">E</option>
+                    <option value="F">F</option>
+                    <option value="G">G</option>
+                    <option value="H">H</option>
+                    <option value="I">I</option>
+                    <option value="İ">İ</option>
+                    <option value="J">J</option>
+                    <option value="K">K</option>
+                    <option value="L">L</option>
+                    <option value="M">M</option>
+                    <option value="N">N</option>
+                    <option value="O">O</option>
+                    <option value="Ö">Ö</option>
+                    <option value="P">P</option>
+                    <option value="R">R</option>
+                    <option value="S">S</option>
+                    <option value="Ş">Ş</option>
+                    <option value="T">T</option>
+                    <option value="U">U</option>
+                    <option value="Ü">Ü</option>
+                    <option value="V">V</option>
+                    <option value="Y">Y</option>
+                    <option value="Z">Z</option>
+                </select>
+                <input type="submit" value="ARAMA">
+            </form>
+        </div>
+
+        <div id="birimarama" class="tab-content">
+            <form method="GET" action="idariadsoyad.php">
+                <select name="birim" id="birim">
+                    <option value="">Fakülte Seçiniz</option>
+                    <option value="rektorlugegorebirim">REKTÖRLÜĞE GÖRE BİRİMLER</option>
+                </select>
+
+                <input type="submit" value="ARAMA">
+            </form>
+        </div>
+
+        <div id="adsoyadarama" class="tab-content">
+            <form method="GET" action="idariadsoyad.php">
+                <label for="adsoyad"></label>
+                <input type="text" id="adsoyad" name="adsoyad" placeholder="Ad Soyad Giriniz" value="">
+                <button type="submit">ARAMA</button>
+        </div>
+        <div id="altbirimarama" class="tab-content">
+            <form method="GET" action="idariunvan.php">
+                <select name="idari_baskanliklar" id="idari_baskanliklar">
+                    <option value="genelsekreterlik">GENEL SEKRETERLİK</option>
+                    <option value="bilgiislem">BİLGİ İŞLEM DAİRE BAŞKANLIĞI</option>
+                    <option value="personel">PERSONEL DAİRE BAŞKANLIĞI</option>
+                    <option value="stratejigelistirme">STRATEJİ GELİŞTİRME DAİRE BAŞKANLIĞI</option>
+                    <option value="yapiisleri">YAPI İŞLERİ VE TEKNİK DAİRE BAŞKANLIĞI</option>
+                    <option value="sks">SAĞLIK, KÜLTÜR VE SPOR DAİRE BAŞKANLIĞI</option>
+                    <option value="ogrenciisleri">ÖĞRENCİ İŞLERİ DAİRE BAŞKANLIĞI</option>
+                    <option value="kutuphane">KÜTÜPHANE VE DOKÜMANTASYON DAİRE BAŞKANLIĞI</option>
+                    <option value="destekhizmetleri">DESTEK HİZMETLERİ DAİRE BAŞKANLIĞI</option>
+                    <option value="idarimali">İDARİ VE MALİ İŞLER DAİRE BAŞKANLIĞI</option>
+                    <option value="hukukmusavirligi">HUKUK MÜŞAVİRLİĞİ</option>
+                    <option value="basin">BASIN VE HALKLA İLİŞKİLER BİRİMİ</option>
+                    <option value="icdenetim">İÇ DENETİM BİRİMİ</option>
+                </select>
+                <input type="submit" value="ARAMA">
+            </form>
+
+        </div>
+    </div>
+    <style>
+        .footer-img {
+            width: 70%;
+            height: auto;
+            margin-left: auto;
+            /* Sol ve sağda eşit boşluk bırak */
+            margin-right: auto;
+            /* Ortala */
+            display: block;
+            /* Görseli ortalamak için */
+        }
+
+        #adsoyadarama {
+            width: 100%;
+            max-height: 80%;
+            /* Genişlik ayarı */
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        #adsoyadarama input[type="text"] {
+            padding: 12px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            width: 100%;
+            /* Daha kısa input alanı */
+            box-sizing: border-box;
+        }
+
+        #adsoyadarama button {
+            margin-top: 15px;
+            padding: 10px 15px;
+            background-color: #1ea8cd;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        /* Görsellerin üstündeki yazı */
+        .image-container {
+            position: relative;
+            width: 100%;
+            height: auto;
+        }
+
+        img {
+            height: auto;
+            width: 100%;
+        }
+
+        .text-overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+            text-align: center;
+        }
+
+        /* Responsive Düzenlemeler */
+        @media (max-width: 768px) {
+
+
+            .text-overlay {
+                font-size: 30px;
+                /* Küçük ekranlar için yazı boyutunu küçült */
+            }
+        }
+
+        @media (max-width: 480px) {
+            .text-overlay {
+                font-size: 24px;
+                /* Çok küçük ekranlar için yazıyı daha da küçült */
+            }
+
+            footer {
+                background-color: #262f59;
+                /* Dark blue background */
+                color: #fff;
+                /* White text color */
+                text-align: center;
+                padding: 15px 0;
+                font-size: 14px;
+                margin-top: auto;
+                /* Footer'ı sayfanın altına iter */
+            }
+
+            .footer-container {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                max-width: 1200px;
+                margin: 0 auto;
+                /* Ortalamak için */
+                padding: 0 20px;
+            }
+
+            .footer-container p {
+                margin: 0;
+            }
+
+            .social-icons a {
+                color: #fff;
+                margin: 0 8px;
+                text-decoration: none;
+                font-size: 18px;
+                transition: color 0.3s ease;
+            }
+
+            .social-icons a:hover {
+                color: #1da1f2;
+                /* Twitter Blue */
+            }
+
+            /* Responsive tasarım */
+            @media (max-width: 768px) {
+                .footer-container {
+                    flex-direction: column;
+                    /* İçeriği dikey hizala */
+                    text-align: center;
+                }
+
+                .social-icons {
+                    margin-top: 10px;
+                    /* Sosyal medya ikonları için boşluk */
+                }
+
+                .social-icons a {
+                    margin: 0 5px;
+                    /* İkonlar arasında biraz boşluk bırak */
+                    font-size: 16px;
+                    /* Mobilde ikonları biraz küçült */
+                }
+            }
+
+            @media (max-width: 480px) {
+                footer {
+                    font-size: 12px;
+                    /* Daha küçük ekranlarda yazıyı küçült */
+                    padding: 10px 0;
+                    /* Daha az padding */
+                }
+            }
+        }
+    </style>
+    <script>
+        function ara() {
+            const adsoyad = document.getElementById('adsoyad').value; // Kullanıcıdan değer al
+            fetch(`idariphp.php?adsoyad=${encodeURIComponent(adsoyad)}`) // 'ye GET isteği gönder
+                .then(response => response.json()) // JSON olarak yanıtı al
+                .then(data => {
+                    const tabloGovde = document.getElementById('tabloGovde');
+                    tabloGovde.innerHTML = ""; // Önce tabloyu temizle
+
+                    if (data.length > 0) {
+                        data.forEach(personel => {
+                            // Her bir satır için tabloya veri ekle
+                            const row = `
+                                <tr>
+                                    <td>${personel.akademik_unvan}</td>
+                                    <td>${personel.akademik_adsoyad}</td>
+                                    <td>${personel.akademik_fakulte}</td>
+                                    <td>${personel.akademik_bolum}</td>
+                                </tr>
+                            `;
+                            tabloGovde.innerHTML += row;
+                        });
+                    } else {
+                        tabloGovde.innerHTML = "<tr><td colspan='4'>Sonuç bulunamadı.</td></tr>";
+                    }
+                })
+                .catch(error => {
+                    console.error("Veri çekilirken hata oluştu: ", error);
+                });
+        }
+    </script>
+    <div class="footer-img">
+        <img src="images/footer1.png" alt="">
+    </div>
+    <footer>
+        <div class="footer-container">
+            <p>2018 - 2024 © Malatya Turgut Üniversitesi Bilgi İşlem Daire Başkanlığı</p>
+            <div class="social-icons">
+                <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

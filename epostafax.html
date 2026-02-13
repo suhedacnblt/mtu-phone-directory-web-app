@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTU|Telefon Rehberi</title>
+    <link rel="stylesheet" href="epostafax.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+        integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <style>
+        #adsoyadarama {
+            width: 40%;
+
+        }
+
+        #adsoyadarama input {
+            margin-left: 150px;
+            border-radius: 20px;
+            border: none;
+            outline: none;
+            padding: 8px;
+            font-size: 16px;
+            width: 50%;
+        }
+
+        #adsoyadarama button {
+
+            background-color: #1ea8cd;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            font-size: 16px;
+            border-radius: 20px;
+            cursor: pointer;
+
+
+        }
+
+        #adsoyadarama button:hover {
+            background-color: #0056b3;
+        }
+
+        #adsoyadarama input[type="text"]:focus {
+            border-color: #007bff;
+            outline: none;
+        }
+
+        #adsoyadarama button:focus {
+            outline: none;
+        }
+
+        /* Stil seçenekleri */
+        #adsoyadarama input[type="text"]::placeholder {
+            color: #aaa;
+            font-style: italic;
+        }
+    </style>
+    <header class="header">
+        <div class="header-content">
+            <a href="tel:04228461265" class="header-link">
+                <i class="fas fa-phone"></i> 0(422)8461265
+            </a>
+            <a href="mailto:basinyayin@erciyes.edu.tr" class="header-link">
+                <i class="fas fa-envelope"></i> oidb@ozal.edu.tr
+            </a>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/malatyaturgutozaledu/?locale=tr_TR" target="_blank"><i
+                        class="fab fa-facebook"></i></a>
+                <a href="https://x.com/MTU_ozaledu?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"
+                    target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.instagram.com/malatyaturgutozaledu/" target="_blank"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="https://tr.linkedin.com/school/malatya-turgut-ozal-universitesi/" target="_blank"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="https://www.youtube.com/channel/UC1vdFuS3OMIn5jwOIUyAdKQ" target="_blank"><i
+                        class="fab fa-youtube"></i></a>
+
+            </div>
+            <div id="adsoyadarama" class="tab-content">
+                <form method="GET" action="adsoyad.php">
+                    <label for="adsoyad"></label>
+                    <input type="text" id="adsoyad" name="adsoyad" placeholder="Ad Soyad Giriniz" value="">
+                    <button type="submit">ARAMA</button>
+            </div>
+        </div>
+    </header>
+    <header>
+        <nav>
+            <ul class="nav-bar">
+                <li class="logo"><a href="home.html"> <img src="images/logo.png" alt=""></a></li>
+                <input type="checkbox" id="check">
+                <span class="menu">
+                    <li><a href="home.html">ANA SAYFA</a></li>
+                    <li><a href="santral.html">SANTRAL</a></li>
+                    <li><a href="epostafax.html">E-POSTA FAX </a></li>
+                    <li><a href="kampustelefon.html">KAMPÜS TELEFON</a></li>
+                    <li><a href="malatyatelefon.html">MALATYA TELEFON</a></li>
+                    <li class="menu-search-bar">
+                        <input type="text" placeholder="   Akademik-İdari Personel, Birim Adı?">
+                        <button>Arama</button>
+                    </li>
+                    <label for="check" class="close-menu"><i class="fas fa-times"></i></label>
+                </span>
+                <label for="check" class="open-menu"><i class="fas fa-bars"></i></label>
+            </ul>
+        </nav>
+    </header>
+    <div class="image-container">
+        <img src="images/deneme1.png" alt="Fotoğraf">
+        <div class="text-overlay">Birim E-Posta Fax </div>
+    </div>
+    <div class="bosluk">
+    </div>
+
+    <table>
+        <tr>
+            <th class="tb-title">İdari Birimler</th>
+            <th class="tb-title">E-Posta </th>
+            <th class="tb-title">Santral</th>
+            <th class="tb-title"> Fax</th>
+
+        </tr>
+        <th>Turgut Özal Üniversitesi</th>
+        <th>matu@hs01.kep.tr </th>
+        <th>(0422) 846 12 55</th>
+        <th> (0422) 846 12 25</th>
+        <tr>
+            <th>Rektörlük</th>
+            <th> rektor@ozal.edu.tr </th>
+            <th>(0422) 502 80 00-01</th>
+            <th> </th>
+        </tr>
+        <tr>
+
+        <tr>
+            <th>Rektör Yardımcılığı </th>
+            <th> orhan.gunduz@ozal.edu.tr </th>
+            <th> (0422) 502 80 02</th>
+            <th> </th>
+        </tr>
+        <tr>
+            <th>Rektörlük Yardımcılığı</th>
+            <th>ilhan.erdem@ozal.edu.tr </th>
+            <th> (0422) 502 80 02</th>
+            <th> </th>
+        </tr>
+        <tr>
+            <th>Genel Sekreterlik </th>
+            <th>ahmet.ozkan@ozal.edu.tr </th>
+            <th> (0422) 502 80 07 (Dahili 1028)</th>
+            <th> </th>
+        </tr>
+        <tr>
+            <th>Genel Sekreter Yardımcılığı </th>
+            <th>abuzer.yesil@ozal.edu.tr </th>
+            <th> (0422) 502 80 07 (Dahili 1102)</th>
+            <th> </th>
+        </tr>
+        <tr>
+            <th>Şube Müdürü </th>
+            <th>emine.isik@ozal.edu.tr </th>
+            <th> (0422) 846 12 55 -
+                <br>(0422) 504 80 00 (Dahili 1026)
+            </th>
+            <th> </th>
+        </tr>
+        <tr>
+            <th class="tb-title">Daire Başkanlıkları </th>
+            <th class="tb-title">E-Posta </th>
+            <th class="tb-title">Santral</th>
+            <th class="tb-title"> Fax</th>
+        </tr>
+        <th>Bilgi İşlem Daire Başkanlığı</th>
+        <th>bidb@ozal.edu.tr </th>
+        <th> (0422) 846 12 55</th>
+        <th> (0422) 846 12 25</th>
+        </tr>
+        </tr>
+        <th>İdari ve Mali İşler Daire Başkanlığı</th>
+        <th>imid@ozal.edu.tr </th>
+        <th></th>
+        <th> (0422) 504 80 00-07 <br> (0422) 846 12 55 <br> (0422) 846 12 25 </th>
+        </tr>
+        </tr>
+        <th>Kütüphane ve Dokümantasyon Daire Başkanlığı</th>
+        <th>kutuphane@ozal.edu.tr </th>
+        <th>(0422) 504 80 00-07 <br>(0422) 846 12 55
+            <br> (0422) 846 12 25
+        </th>
+        <th> </th>
+        </tr>
+        </tr>
+        <th>Öğrenci İşleri Daire Başkanlığı</th>
+        <th>oidb@ozal.edu.tr </th>
+        <th> (0422) 502 80 11</th>
+        <th> (0422) 846 12 25</th>
+        </tr>
+        </tr>
+        <th>Personel Daire Başkanlığı</th>
+        <th>personel@ozal.edu.tr </th>
+        <th> (0422) 846 12-55 <br>(0422) 504 80 00-06</th>
+        <th> (0422) 846 12 25</th>
+        </tr>
+        </tr>
+        <th>Sağlık Kültür ve Spor Daire Başkanlığı</th>
+        <th>sks@ozal.edu.tr</th>
+        <th> (0422) 504 80 00-07 <br> (0422) 846 12 55
+            <br>(0422) 846 12 25
+        </th>
+        <th> (0422) 846 12 25</th>
+        </tr>
+        <tr>
+            <th>Strateji Geliştirme Daire Başkanlığı</th>
+            <th>strateji@ozal.edu.tr</th>
+            <th>(0422) 846 12 55-65</th>
+            <th></th>
+        </tr>
+        <tr>
+            <th>Yapı İşleri ve Teknik Daire Başkanlığı</th>
+            <th>yidb@ozal.edu.tr</th>
+            <th>(0422)846 12 55 <br>(0422) 504 80 00-06
+            </th>
+            <th></th>
+        </tr>
+        <tr>
+            <th class="tb-title">Rektörlüğe Bağlı Birimler </th>
+            <th class="tb-title">E-Posta </th>
+            <th class="tb-title">Santral</th>
+            <th class="tb-title"> Fax</th>
+        </tr>
+        <tr>
+            <th>Hukuk Müşavirliği </th>
+            <th>arabulucu@ozal.edu.tr
+            </th>
+            <th></th>
+            <th> </th>
+        </tr>
+        <tr>
+            <th>Enerji Yönetim Birimi </th>
+            <th>E-Posta </th>
+            <th>Santral</th>
+            <th> Fax</th>
+        </tr>
+        <tr>
+            <th>Kurumsal İletişim Koordinatörlüğü </th>
+            <th>E-Posta </th>
+            <th>Santral</th>
+            <th> Fax</th>
+        </tr>
+        <tr>
+            <th>Ortak Dersler Bölüm Başkanlığı </th>
+            <th> </th>
+            <th>(0422) 504 80 00-07 <br>(0422) 846 12 55</th>
+            <th> </th>
+        </tr>
+        <tr>
+            <th class="tb-title">Fakülteler </th>
+            <th class="tb-title">E-Posta </th>
+            <th class="tb-title">Santral</th>
+            <th class="tb-title"> Fax</th>
+        </tr>
+        <tr>
+            <th>Mühendislik ve Doğa Bilimleri Fakültesi </th>
+            <th>matu@hs01.kep.tr </th>
+            <th>(0422) 846 12 55 <br> (0422) 846 12 65</th>
+            <th> (0422) 502 80 03</th>
+        </tr>
+        <tr>
+            <th>Sağlık Bilimleri Fakültesi </th>
+            <th>bilgi@ozal.edu.tr <br>saglikbilim@ozal.edu.tr </th>
+            <th>(0422) 504 80 00-07 <br> (0422) 846 12 55</th>
+            <th> </th>
+        </tr>
+        <tr>
+            <th>Sanat Tasarım ve Mimarlık Fakültesi </th>
+            <th> matu@hs01.kep.tr </th>
+            <th>(0422) 504 80 00 -06</th>
+            <th> Fax</th>
+        </tr>
+        <tr>
+            <th>Sosyal ve Beşeri Bilimler Fakültesi </th>
+            <th>matu@hs01.kep.tr</th>
+            <th>(0422) 846 12 55 <br>(0422) 846 12 65</th>
+            <th> (0422) 846 12 25</th>
+        </tr>
+        <tr>
+            <th>Tıp Fakültesi </th>
+            <th>tip@ozal.edu.tr</th>
+            <th>
+                (0422) 846 12 55 <br> (0422) 846 12 65</th>
+            <th> (0422) 846 12 25</th>
+        </tr>
+        <tr>
+            <th>Ziraat Fakültesi </th>
+            <th>ziraatfakultesi@ozal.edu.tr</th>
+            <th>(0422) 846 12 55 <br> (0422) 846 12 65</th>
+            <th> (0422) 502 80 03</th>
+        </tr>
+        <tr>
+            <th class="tb-title"> Meslek Yüksekokulları </th>
+            <th class="tb-title">E-Posta </th>
+            <th class="tb-title">Santral</th>
+            <th class="tb-title"> Fax</th>
+        </tr>
+        <tr>
+            <th>Akçadağ Meslek Yüksekokulu</th>
+            <th>akcadagmyo@ozal.edu.tr</th>
+            <th>(0422) 417 14 10 </th>
+            <th>(0422) 846 12 25</th>
+        </tr>
+        <tr>
+            <th>Arapgir Meslek Yüksekokulu</th>
+            <th>arapgir@ozal.edu.tr</th>
+            <th>(0422) 811 38 49</th>
+            <th>(0422) 811 38 43</th>
+        </tr>
+        <tr>
+            <th>Battalgazi Meslek Yüksekokulu</th>
+            <th>battalgazi@ozal.edu.tr</th>
+            <th>(0422) 504 80 00-07 <br>(0422) 846 12 55</th>
+            <th></th>
+
+        </tr>
+        <tr>
+            <th>Darende Bekir Ilıcak Meslek Yüksekokulu</th>
+            <th></th>
+            <th> (0422) 846 12 55 <br>(0422) 846 12 65 <br>Dahili:1900</th>
+            <th></th>
+        </tr>
+        <tr>
+            <th>Doğanşehir Vahap Küçük Meslek Yüksekokulu</th>
+            <th></th>
+            <th>(0422) 504 80 00-06 <br>(0422) 846 12 55</th>
+            <th>(0422) 846 12 25</th>
+        </tr>
+        <tr>
+            <th>Hekimhan Mehmet Emin Sungur Meslek Yüksekokulu</th>
+            <th>hekimhan@ozal.edu.tr</th>
+            <th>(0422) 846 10 40</th>
+            <th></th>
+        </tr>
+        <tr>
+            <th>Kale Turizm ve Otel İşletmeciliği Meslek Yüksekokulu</th>
+            <th>kale@ozal.edu.tr</th>
+            <th>(0422) 861 61 52</th>
+            <th>(0422) 8616150</th>
+        </tr>
+        <tr>
+            <th>Sağlık Hizmetleri Meslek Yüksekokulu</th>
+            <th>bilgi@ozal.edu.tr</th>
+            <th>(0422) 504 80 00-07 <br> (0422) 846 12 55 <br> (0422) 846 12 25</th>
+            <th></th>
+        </tr>
+        <tr>
+            <th>Yeşilyurt Meslek Yüksekokulu</th>
+            <th></th>
+            <th>(0422) 846 12 55</th>
+            <th></th>
+        </tr>
+        <tr>
+            <th class="tb-title"> Yüksekokullar </th>
+            <th class="tb-title">E-Posta </th>
+            <th class="tb-title">Santral</th>
+            <th class="tb-title"> Fax</th>
+        </tr>
+        <tr>
+            <th>Sivil Havacılık Yüksekokulu</th>
+            <th>sivilhavacilik@ozal.edu.tr</th>
+            <th>(0422) 846 12 25 <br>(0422) 846 12 55 </th>
+            <th></th>
+        </tr>
+        <tr>
+            <th>Yabancı Diller Yüksekokulu</th>
+            <th>matu@hs01.kep.tr</th>
+            <th>(0422) 846 12 55 <br>(0422) 846 12 65</th>
+            <th>(0422) 846 12 25</th>
+        </tr>
+
+        <tr>
+            <th class="tb-title">Hastaneler </th>
+            <th class="tb-title">E-Posta </th>
+            <th class="tb-title">Santral</th>
+            <th class="tb-title"> Fax</th>
+        </tr>
+
+    </table>
+    <footer>
+        <div class="footer-container">
+            <p>2003 - 2024 © Erciyes Üniversitesi Bilgi İşlem Daire Başkanlığı</p>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/malatyaturgutozaledu/?locale=tr_TR" target="_blank"><i
+                        class="fab fa-facebook"></i></a>
+                <a href="https://x.com/MTU_ozaledu?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"
+                    target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.youtube.com/channel/UC1vdFuS3OMIn5jwOIUyAdKQ" target="_blank"><i
+                        class="fab fa-youtube"></i></a>
+                <a href="https://www.instagram.com/malatyaturgutozaledu/" target="_blank"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="https://tr.linkedin.com/school/malatya-turgut-ozal-universitesi/" target="_blank"><i
+                        class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+    <style>
+        /* Görsellerin üstündeki yazı */
+        .image-container {
+            position: relative;
+            width: 100%;
+            height: auto;
+        }
+
+        img {
+            height: auto;
+            width: 100%;
+        }
+
+        .text-overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+            text-align: center;
+        }
+
+        /* Responsive Düzenlemeler */
+        @media (max-width: 768px) {
+
+
+            .text-overlay {
+                font-size: 30px;
+                /* Küçük ekranlar için yazı boyutunu küçült */
+            }
+        }
+
+        @media (max-width: 480px) {
+            .text-overlay {
+                font-size: 24px;
+                /* Çok küçük ekranlar için yazıyı daha da küçült */
+            }
+
+
+        }
+    </style>
+</body>
+
+</html>
